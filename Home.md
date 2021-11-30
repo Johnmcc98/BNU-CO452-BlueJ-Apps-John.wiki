@@ -10,7 +10,7 @@ My interests in computing are mainly the designing of applications and how every
 
 ## CO452 Lesson : {Tue 09:00 Nicholas Day}
 1. [App21-01-Enrollments](https://github.com/Johnmcc98/BNU-CO452-BlueJ-Apps-John/tree/master/app211-enrollments)   
-2. [App21-02-Grades]()   
+2. [App21-02-Grades](https://github.com/Johnmcc98/BNU-CO452-BlueJ-Apps-John/tree/master/app212-grades)   
 3. [App21-03-Products]()
 4. [App21-04-Stock]()
 5. [App21-05-Songs]()
